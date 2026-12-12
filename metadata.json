@@ -1,0 +1,6 @@
+{
+  "name": "Grownest LeadPulse AI",
+  "description": "Enterprise AI lead scoring, conversion prediction, engagement decay simulation, and Gemini-powered reactivation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
